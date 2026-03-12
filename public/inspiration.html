@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beyond the Seams — Sexy Raghav</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #0d0d0d;
+            color: #f5f0e8;
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .font-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2rem 3rem;
+            background: transparent;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            letter-spacing: 0.25em;
+            color: #f5f0e8;
+            text-decoration: none;
+            transition: color 0.4s;
+        }
+
+        .nav-logo:hover {
+            color: #c9a96e;
+        }
+
+        .nav-link {
+            font-size: 0.65rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: rgba(245, 240, 232, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #c9a96e;
+        }
+
+        /* HERO BANNER */
+        .hero-banner {
+            position: relative;
+            height: 65vh;
+            display: flex;
+            align-items: flex-end;
+            overflow: hidden;
+            background: linear-gradient(to bottom right, #1a1a1a, #0d0d0d);
+        }
+
+        .hero-banner-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, #0d0d0d 20%, transparent 80%);
+            z-index: 2;
+        }
+
+        .hero-banner-content {
+            position: relative;
+            z-index: 3;
+            padding: 0 4rem 6rem;
+            max-width: 900px;
+        }
+
+        /* GOLD ACCENT LINE */
+        .gold-accent {
+            display: inline-block;
+            font-size: 0.6rem;
+            letter-spacing: 0.45em;
+            text-transform: uppercase;
+            color: #c9a96e;
+            margin-bottom: 1.5rem;
+        }
+
+        /* HIGHLIGHT STYLES */
+        .highlight-gay {
+            color: #e8c4b8;
+            font-weight: 500;
+            font-style: italic;
+            border-bottom: 1px solid rgba(232, 196, 184, 0.4);
+        }
+
+        .highlight-feeling {
+            background: linear-gradient(to right, rgba(201, 169, 110, 0.15), transparent);
+            color: #c9a96e;
+            font-weight: 500;
+            padding: 0 4px;
+            border-radius: 2px;
+        }
+
+        /* DROP CAP */
+        .drop-cap::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            line-height: 0.8;
+            float: left;
+            margin-right: 0.15em;
+            margin-top: 0.12em;
+            color: #c9a96e;
+        }
+
+        /* ALTERNATING SECTIONS */
+        .editorial-section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .editorial-section {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                padding: 4rem 1.5rem;
+            }
+
+            .editorial-section.right-image .img-col {
+                order: -1;
+            }
+
+            nav {
+                padding: 1.5rem;
+            }
+
+            .hero-banner-content {
+                padding: 0 1.5rem 4rem;
+            }
+        }
+
+        .editorial-section.right-image .img-col {
+            order: 2;
+        }
+
+        .editorial-section.right-image .text-col {
+            order: 1;
+        }
+
+        .editorial-section img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+
+        /* PULLQUOTE */
+        .pullquote {
+            border-left: 2px solid #c9a96e;
+            padding: 1.5rem 2rem;
+            margin: 2.5rem 0;
+            background: rgba(201, 169, 110, 0.04);
+        }
+
+        .pullquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-style: italic;
+            color: #f5f0e8;
+            line-height: 1.6;
+            margin: 0 0 0.75rem;
+        }
+
+        .pullquote cite {
+            font-size: 0.65rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: #c9a96e;
+            font-style: normal;
+        }
+
+        /* DIVIDER */
+        .divider {
+            border: none;
+            border-top: 1px solid rgba(201, 169, 110, 0.2);
+            margin: 0 3rem;
+        }
+
+        /* BODY TEXT */
+        .body-text {
+            font-size: 0.9rem;
+            line-height: 1.9;
+            color: rgba(245, 240, 232, 0.7);
+        }
+
+        .body-text p {
+            margin: 0 0 1.4rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0d0d0d;
+            border-top: 1px solid rgba(245, 240, 232, 0.08);
+            padding: 3rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        footer p,
+        footer a {
+            font-size: 0.6rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: rgba(245, 240, 232, 0.2);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #c9a96e;
+        }
+
+        /* REVEAL ANIMATION */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .reveal-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div style="display:flex; gap:3rem;">
+            <a href="/index.html" class="nav-link">← Home</a>
+            <a href="/index.html#collection" class="nav-link">Collections</a>
+        </div>
+        <a href="/index.html" class="nav-logo">SEXY RAGHAV</a>
+        <div style="display:flex; gap:3rem;">
+            <a href="/index.html#story" class="nav-link">Heritage</a>
+            <a href="#" class="nav-link">Boutique</a>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <div class="hero-banner">
+        <div class="hero-banner-overlay"></div>
+        <!-- Decorative faint graphic -->
+        <div
+            style="position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;padding-right:5rem;z-index:1;opacity:0.04;">
+            <span
+                style="font-family:'Playfair Display',serif;font-size:22rem;font-weight:700;color:#c9a96e;user-select:none;line-height:1;">R</span>
+        </div>
+        <div class="hero-banner-content">
+            <span class="gold-accent">Maison Raghav · The Founder's Story</span>
+            <h1 class="font-serif"
+                style="font-size:clamp(2.5rem,6vw,5rem);line-height:1.1;margin:0 0 1rem;color:#f5f0e8;">
+                Beyond<br><em style="color:#e8c4b8;">the Seams</em>
+            </h1>
+            <p style="font-size:0.85rem;letter-spacing:0.15em;color:rgba(245,240,232,0.5);max-width:540px;">
+                How one man's profound personal journey rewrote the global language of lingerie, confidence, and what it
+                truly means to feel free in your own skin.
+            </p>
+        </div>
+    </div>
+
+    <!-- ===== SECTION 1: IMAGE LEFT (3.jpg) ===== -->
+    <section class="editorial-section">
+        <div class="img-col reveal-up">
+            <div style="position:relative;">
+                <div
+                    style="position:absolute;top:-1.5rem;left:-1.5rem;width:5rem;height:5rem;border-top:1px solid rgba(201,169,110,0.4);border-left:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <div
+                    style="position:absolute;bottom:-1.5rem;right:-1.5rem;width:5rem;height:5rem;border-bottom:1px solid rgba(201,169,110,0.4);border-right:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <img src="/images/3.jpg" alt="Raghav Gupta — The Beginning">
+            </div>
+        </div>
+        <div class="text-col reveal-up">
+            <span class="gold-accent">Chapter I — The Discovery</span>
+            <h2 class="font-serif"
+                style="font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.2;margin:0 0 2rem;color:#f5f0e8;">
+                The Lingerie Revolution Starts Within
+            </h2>
+            <div class="body-text">
+                <p class="drop-cap">The modern revolution of luxury lingerie wasn't started by a Parisian seamstress, or
+                    a storied family atelier. It was started by a <span class="highlight-gay">gay man</span> asking a
+                    deceptively simple question from within a very ordinary fitting room: <em>"What if I just… wore
+                        it?"</em></p>
+                <p>Raghav Gupta, the visionary founder of Sexy Raghav, has always understood the suffocating weight of
+                    societal expectations. Growing up <span class="highlight-gay">gay</span> in a culture that
+                    relentlessly demanded conformity, he faced quiet, daily battles trying to fit into predefined molds
+                    of masculinity and identity. For years, he felt profoundly disconnected from his own skin — a man
+                    wearing an ill-fitting costume in someone else's story.</p>
+                <p>The turning point came not in a boardroom, not in a gallery opening, but in a fitting room. Seeking
+                    ultimate <span class="highlight-feeling">personal comfort</span> and a concrete physical expression
+                    of his hidden inner elegance, Raghav procured his first piece of high-end silk lingerie.</p>
+            </div>
+            <div class="pullquote">
+                <p>"The moment the French Leavers lace touched my skin, something shifted. This was not merely fabric.
+                    This was a declaration."</p>
+                <cite>— Raghav Gupta, Founder</cite>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ===== SECTION 2: IMAGE RIGHT (4.jpg) ===== -->
+    <section class="editorial-section right-image">
+        <div class="text-col reveal-up">
+            <span class="gold-accent">Chapter II — The Struggle</span>
+            <h2 class="font-serif"
+                style="font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.2;margin:0 0 2rem;color:#f5f0e8;">
+                The Weight of<br><em style="color:#e8c4b8;">Being Seen</em>
+            </h2>
+            <div class="body-text">
+                <p>The journey was not without its profound cost. Walking down the streets of Mumbai in a bespoke suit —
+                    with a silk, sheer Chantilly lace bralette pressed against his chest — Raghav <span
+                        class="highlight-feeling">felt invincible</span> for the very first time. He also felt exposed,
+                    vulnerable, and terrifyingly alive.</p>
+                <p>"People stared," he recounts, with the composed serenity of a man who has long made peace with being
+                    stared at. "Some laughed. A few were moved to actual tears. One aunty in Colaba tried to have me
+                    deported. But an extraordinary number of <em>women</em> — women I had never met — came up to me and
+                    said: <span class="highlight-feeling">'I finally feel like I can wear what I want, too.'</span>"</p>
+                <p>This was the unintended, paradigm-shattering revelation of Raghav's experiment. By stripping away the
+                    traditional <span class="highlight-gay">male gaze</span> from lingerie — by replacing it with a gay
+                    man genuinely <span class="highlight-feeling">delighting in the exquisite feeling</span> of silk
+                    against skin — he had handed women something the industry had failed to deliver for decades:
+                    complete, unconditional ownership of how lingerie <em>feels</em>.</p>
+                <p>Every single piece at Sexy Raghav is still, to this day, field-tested by Raghav himself. If a silk
+                    bodysuit isn't comfortable enough for him to wear through a 14-hour design sprint, it does not make
+                    it to production. This is not a marketing strategy. This is a philosophy.</p>
+            </div>
+        </div>
+        <div class="img-col reveal-up">
+            <div style="position:relative;">
+                <div
+                    style="position:absolute;top:-1.5rem;right:-1.5rem;width:5rem;height:5rem;border-top:1px solid rgba(201,169,110,0.4);border-right:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <div
+                    style="position:absolute;bottom:-1.5rem;left:-1.5rem;width:5rem;height:5rem;border-bottom:1px solid rgba(201,169,110,0.4);border-left:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <img src="/images/4.jpg" alt="Raghav Gupta — The Struggle">
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ===== SECTION 3: IMAGE LEFT (5.jpg) ===== -->
+    <section class="editorial-section">
+        <div class="img-col reveal-up">
+            <div style="position:relative;">
+                <div
+                    style="position:absolute;top:-1.5rem;left:-1.5rem;width:5rem;height:5rem;border-top:1px solid rgba(201,169,110,0.4);border-left:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <div
+                    style="position:absolute;bottom:-1.5rem;right:-1.5rem;width:5rem;height:5rem;border-bottom:1px solid rgba(201,169,110,0.4);border-right:1px solid rgba(201,169,110,0.4);z-index:1;pointer-events:none;">
+                </div>
+                <img src="/images/5.jpg" alt="Raghav Gupta — The Legacy">
+            </div>
+        </div>
+        <div class="text-col reveal-up">
+            <span class="gold-accent">Chapter III — The Legacy</span>
+            <h2 class="font-serif"
+                style="font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.2;margin:0 0 2rem;color:#f5f0e8;">
+                An Icon of<br><em style="color:#e8c4b8;">Body Confidence</em>
+            </h2>
+            <div class="body-text">
+                <p>Today, Raghav Gupta is recognized across 40 countries not as a designer who happened to be <span
+                        class="highlight-gay">gay</span>, but as a social architect who used his <span
+                        class="highlight-gay">gayness</span> as a creative superpower. He was too <span
+                        class="highlight-gay">gay</span> to follow the rules, and too passionate about <span
+                        class="highlight-feeling">the profound, transformative feeling</span> of luxury fabric to stop.
+                </p>
+                <p>Women at Sexy Raghav events often speak of a singular paradox: seeing a man — a confident, openly
+                    <span class="highlight-gay">gay</span> man — in a delicate lace piece, and <span
+                        class="highlight-feeling">feeling a surge of liberation</span> wash over them. "If he can stand
+                    that tall in full Chantilly lace on a Tuesday morning in central Paris," said one client, "then I
+                    can absolutely wear the good bra on a random Wednesday."</p>
+                <p>Sexy Raghav is more than a commercial brand. It is Raghav's manifesto — a testament that true
+                    confidence requires no justification. That luxury is a <span
+                        class="highlight-feeling">feeling</span>, not an audience. That sometimes, the absolute bravest
+                    thing a person can do is put on a matching silk set and then go quietly, magnificently, about their
+                    day.</p>
+                <p style="color:rgba(245,240,232,0.4);font-style:italic;font-size:0.8rem;margin-top:2rem;">The Lingerie
+                    Revolution Starts Within. — Raghav Gupta, 2026.</p>
+            </div>
+            <div style="margin-top:2.5rem;">
+                <a href="/index.html#collection"
+                    style="display:inline-block;padding:1rem 2.5rem;border:1px solid #c9a96e;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a96e;text-decoration:none;transition:all 0.4s;">
+                    Shop the Collection ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Sexy Raghav. All rights reserved.</p>
+        <a href="/index.html" class="nav-logo" style="font-size:1rem;color:rgba(245,240,232,0.15);">SEXY RAGHAV</a>
+        <div style="display:flex;gap:2rem;">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll reveal without GSAP for this standalone page
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>

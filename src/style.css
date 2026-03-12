@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-black text-brand-cream overflow-x-hidden;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Canvas Scroll Section */
+#canvas-section {
+  height: 600vh;
+  position: relative;
+}
+
+#sticky-canvas-wrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+#scroll-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: #0d0d0d;
+}
+
+/* Overlay text on canvas */
+.canvas-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 8vh;
+  pointer-events: none;
+  z-index: 10;
+  background: linear-gradient(to top, rgba(13, 13, 13, 0.75) 0%, transparent 55%);
+}
+
+/* Gold underline accent */
+.gold-line::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 1px;
+  background: #c9a96e;
+  margin: 14px auto 0;
+}
+
+/* Product Cards */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Reveal animation base state - handled by GSAP entirely to avoid from() computed style bugs */
+.reveal {
+  visibility: hidden;
+}
+
+/* Marquee / ticker */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-inner {
+  animation: marquee 18s linear infinite;
+}
+
+/* Nav link style */
+.nav-link {
+  @apply text-xs tracking-widest uppercase text-brand-cream/60 hover:text-brand-gold transition-colors duration-300;
+}

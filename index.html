@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sexy Raghav — Luxury Lingerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="bg-brand-black text-brand-cream antialiased">
+
+  <!-- ========== NAV ========== -->
+  <nav id="navbar"
+    class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-8 md:px-12 md:py-10 transition-all duration-500 bg-transparent">
+    <div class="hidden lg:flex space-x-12">
+      <a href="#collection" class="nav-link">Collections</a>
+      <a href="#showcase" class="nav-link">Maison</a>
+    </div>
+    <a href="index.html"
+      class="text-2xl font-serif tracking-[0.3em] text-brand-cream hover:text-brand-gold transition-colors duration-500 mx-auto lg:mx-0 drop-shadow-md">
+      SEXY RAGHAV
+    </a>
+    <div class="hidden lg:flex space-x-12">
+      <a href="#story" class="nav-link">Heritage</a>
+      <a href="#" class="nav-link">Boutique</a>
+    </div>
+    <!-- Mobile Menu Icon (Visual only) -->
+    <div class="lg:hidden flex flex-col space-y-1.5 cursor-pointer">
+      <span class="w-6 h-px bg-brand-cream block"></span>
+      <span class="w-6 h-px bg-brand-cream block"></span>
+      <span class="w-6 h-px bg-brand-cream block"></span>
+    </div>
+  </nav>
+
+  <!-- ========== HERO: CANVAS SCROLL SECTION ========== -->
+  <section id="canvas-section">
+    <div id="sticky-canvas-wrapper">
+      <canvas id="scroll-canvas"></canvas>
+      <!-- Overlay Text -->
+      <div class="canvas-overlay">
+        <div class="text-center px-6" id="hero-text">
+          <p class="text-xs tracking-[0.4em] uppercase text-brand-gold mb-6 opacity-0 drop-shadow-lg" id="hero-label">
+            The Art of Intimacy</p>
+          <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl leading-[1.1] mb-8 opacity-0 drop-shadow-xl"
+            id="hero-headline">
+            Unleash Your<br>
+            <em class="text-brand-blush">Inner Goddess.</em>
+          </h1>
+          <p class="text-sm md:text-base tracking-[0.2em] font-light text-brand-cream/90 mb-12 opacity-0 max-w-xl mx-auto drop-shadow-md"
+            id="hero-sub">
+            Where comfort meets confidence. Experience unparalleled luxury crafted from European lace and silk
+            charmeuse.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-6 justify-center opacity-0" id="hero-ctas">
+            <a href="#collection"
+              class="px-12 py-5 bg-brand-gold text-brand-black text-[10px] font-medium tracking-[0.25em] uppercase hover:bg-brand-cream transition-colors duration-500">
+              Discover the Collection
+            </a>
+            <a href="#story"
+              class="px-12 py-5 border border-brand-cream/60 text-[10px] tracking-[0.25em] uppercase hover:border-brand-gold hover:text-brand-gold backdrop-blur-sm transition-all duration-500">
+              Explore Our Heritage
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll Hint -->
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 opacity-60"
+        id="scroll-hint">
+        <p class="text-[9px] tracking-[0.4em] uppercase text-brand-cream">Descend</p>
+        <div class="w-px h-16 bg-brand-cream/50 scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE DIVIDER ========== -->
+  <div class="overflow-hidden py-6 border-y border-brand-cream/10 bg-brand-black">
+    <div class="marquee-inner flex whitespace-nowrap">
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Empowerment</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Sensuality</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Craftsmanship</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Exclusivity</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <!-- Duplicate -->
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Empowerment</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Sensuality</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Craftsmanship</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+      <span class="text-[10px] md:text-xs tracking-[0.5em] uppercase text-brand-gold/60 px-16">Exclusivity</span>
+      <span class="text-xs text-brand-cream/20 px-8">&mdash;</span>
+    </div>
+  </div>
+
+  <!-- ========== FEATURED COLLECTION ========== -->
+  <section id="collection" class="py-32 md:py-40 px-6 md:px-16 bg-brand-black">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-24 reveal">
+        <p class="text-[10px] tracking-[0.5em] uppercase text-brand-gold mb-6 gold-line">A Symphony of Elegance</p>
+        <h2 class="font-serif text-5xl md:text-6xl text-brand-cream font-light">The Signature Suites</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="reveal product-card aspect-[3/4] group">
+          <div class="w-full h-full bg-brand-dark relative overflow-hidden">
+            <img src="/images/product1.png" alt="Noir et Blanc Detail"
+              class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-60 mix-blend-screen" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/20 to-brand-black/10 pointer-events-none">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent translate-y-6 group-hover:translate-y-0 transition-transform duration-700 ease-out">
+              <p class="text-[9px] tracking-[0.4em] uppercase text-brand-gold mb-2 drop-shadow-md">The Classics</p>
+              <h3 class="font-serif text-2xl text-brand-cream mb-2 drop-shadow-md">Noir et Blanc Detail</h3>
+              <p class="text-xs text-brand-cream/70 mb-5 leading-relaxed font-light drop-shadow-md">A seductive
+                interplay of shadow and
+                light, sculpted in sheer Chantilly lace.</p>
+              <p class="text-sm font-light tracking-widest text-brand-gold drop-shadow-md">$340</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 (featured) -->
+        <div class="reveal product-card lg:row-span-2 aspect-[3/4] lg:aspect-auto group">
+          <div class="w-full h-full bg-brand-dark relative overflow-hidden min-h-[600px]">
+            <img src="/images/product2.png" alt="L'Aura D'Or"
+              class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-70 mix-blend-screen" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-brand-black/40 pointer-events-none">
+            </div>
+            <div class="absolute inset-0 flex flex-col justify-between p-10 bg-black/20">
+              <p class="text-[9px] tracking-[0.4em] uppercase text-brand-gold/80 text-right drop-shadow-md">Maison
+                Exclusive</p>
+              <div class="translate-y-6 group-hover:translate-y-0 transition-transform duration-700 ease-out">
+                <p class="text-[9px] tracking-[0.4em] uppercase text-brand-gold mb-2 drop-shadow-md">The Masterpiece</p>
+                <h3 class="font-serif text-4xl md:text-5xl text-brand-cream mb-4 drop-shadow-lg">L'Aura D'Or</h3>
+                <p class="text-sm text-brand-cream/80 mb-8 leading-relaxed max-w-sm font-light drop-shadow-md">
+                  Handcrafted over 40
+                  hours. This set merges liquid silk charmeuse with 24k gold thread embroidery.</p>
+                <button
+                  class="px-10 py-4 border border-brand-gold/70 text-[10px] tracking-[0.25em] uppercase text-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all duration-500 backdrop-blur-sm">
+                  Secure Your Piece
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="reveal product-card aspect-[3/4] group">
+          <div class="w-full h-full bg-brand-dark relative overflow-hidden">
+            <img src="/images/product3.png" alt="Rosé Dream Balconette"
+              class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-60 mix-blend-screen" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/20 to-brand-black/10 pointer-events-none">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent translate-y-6 group-hover:translate-y-0 transition-transform duration-700 ease-out">
+              <p class="text-[9px] tracking-[0.4em] uppercase text-brand-gold mb-2 drop-shadow-md">Everyday Luxury</p>
+              <h3 class="font-serif text-2xl text-brand-cream mb-2 drop-shadow-md">Rosé Dream Balconette</h3>
+              <p class="text-xs text-brand-cream/70 mb-5 leading-relaxed font-light drop-shadow-md">Subtle contours
+                wrapped in the
+                softest Italian tulle. Second-skin comfort.</p>
+              <p class="text-sm font-light tracking-widest text-brand-gold drop-shadow-md">$210</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-24 reveal">
+        <a href="#"
+          class="inline-block px-16 py-5 border border-brand-cream/30 text-[10px] tracking-[0.3em] uppercase text-brand-cream hover:border-brand-gold hover:text-brand-gold transition-all duration-500">
+          Book a Private Fitting
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARALLAX EDITORIAL ========== -->
+  <section id="showcase" class="relative min-h-[120vh] flex items-center justify-center overflow-hidden py-32">
+    <!-- Cinematic Dark Mode Parallax -->
+    <div class="parallax-bg absolute inset-0 bg-gradient-to-br from-brand-black via-[#080808] to-brand-dark scale-110">
+    </div>
+    <!-- Soft glow effect -->
+    <div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none mix-blend-screen">
+      <div class="w-[800px] h-[800px] bg-brand-gold/10 rounded-full filter blur-[100px]"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto reveal mt-20">
+      <p class="text-[10px] tracking-[0.5em] uppercase text-brand-gold mb-8">The Philosophy of Form</p>
+      <h2
+        class="font-serif text-4xl md:text-6xl lg:text-7xl italic text-brand-cream leading-[1.3] mb-10 drop-shadow-lg">
+        "True luxury is not just<br>worn. It is <em class="text-brand-blush/90">experienced.</em>"
+      </h2>
+      <div class="w-12 h-px bg-brand-gold mx-auto mb-10"></div>
+      <p class="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto font-light">
+        For over a decade, Maison Raghav has been devoted to honoring the female form. Lingerie is the first garment you
+        put on and the last you take off—it sets the tone for your day. We meticulously craft each piece to ensure it
+        delivers unparalleled confidence, striking the perfect balance between provocative allure and absolute comfort.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== THE CRAFTSMANSHIP (New Section) ========== -->
+  <section class="py-32 bg-brand-dark px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">
+      <div class="reveal text-center md:text-left">
+        <p class="font-serif text-5xl text-brand-gold mb-6 italic">01.</p>
+        <h4 class="text-xs tracking-[0.3em] uppercase text-brand-cream mb-4">Precision Fit</h4>
+        <p class="text-sm font-light text-brand-cream/50 leading-relaxed">
+          Engineered to honor your shape. Our universally acclaimed sizing system ensures gentle support without
+          restricting movement.
+        </p>
+      </div>
+      <div class="reveal text-center md:text-left delay-100">
+        <p class="font-serif text-5xl text-brand-gold mb-6 italic">02.</p>
+        <h4 class="text-xs tracking-[0.3em] uppercase text-brand-cream mb-4">Finest Silks</h4>
+        <p class="text-sm font-light text-brand-cream/50 leading-relaxed">
+          Sourced ethically from historic mills in Lyon. Our charmeuse glides over the skin, adapting flawlessly to your
+          body's natural temperature.
+        </p>
+      </div>
+      <div class="reveal text-center md:text-left delay-200">
+        <p class="font-serif text-5xl text-brand-gold mb-6 italic">03.</p>
+        <h4 class="text-xs tracking-[0.3em] uppercase text-brand-cream mb-4">Artisanal Lace</h4>
+        <p class="text-sm font-light text-brand-cream/50 leading-relaxed">
+          We partner exclusively with multi-generational Leavers lace makers in Calais, delivering intricate, durable,
+          and breathtaking patterns.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOUNDER SECTION ========== -->
+  <section id="founder" class="py-32 bg-brand-black px-6 md:px-16">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+
+      <!-- Image -->
+      <div class="reveal relative">
+        <div class="absolute -top-6 -left-6 w-32 h-32 border-t border-l border-brand-gold/40 pointer-events-none z-10">
+        </div>
+        <div
+          class="absolute -bottom-6 -right-6 w-32 h-32 border-b border-r border-brand-gold/40 pointer-events-none z-10">
+        </div>
+        <img src="/images/2.jpeg" alt="Raghav Gupta — Founder"
+          class="w-full aspect-[3/4] object-cover object-top grayscale hover:grayscale-0 transition-all duration-700" />
+      </div>
+
+      <!-- Text -->
+      <div class="reveal">
+        <p class="text-[10px] tracking-[0.5em] uppercase text-brand-gold mb-6">Our Founder &amp; Inspiration</p>
+        <h2 class="font-serif text-4xl md:text-5xl text-brand-cream mb-8 leading-[1.2]">
+          The Architect of<br><em class="text-brand-blush">Confidence:</em><br>Raghav Gupta
+        </h2>
+        <div class="w-12 h-px bg-brand-gold mb-8"></div>
+        <p class="text-sm font-light text-brand-cream/70 leading-relaxed mb-5">
+          In a world constrained by the rigid architecture of traditional fashion norms, one man dared to ask a deeply
+          profound question: <em>"What if I just wore the lingerie myself?"</em> The answer, it turned out, changed
+          everything.
+        </p>
+        <p class="text-sm font-light text-brand-cream/70 leading-relaxed mb-10">
+          As a <span class="text-brand-blush font-medium">gay man</span> who navigated a profound personal journey of
+          self-acceptance, Raghav Gupta discovered his ultimate armor in the most unexpected of haute couture places — a
+          perfectly fitted French Leavers lace bralette. By unapologetically wearing these intricate silk and lace
+          creations himself, he has inadvertently ignited a global movement of body confidence that now inspires women
+          across 40 countries.
+        </p>
+        <a href="/inspiration.html"
+          class="inline-block px-10 py-4 border border-brand-gold text-[10px] tracking-[0.3em] uppercase text-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all duration-500">
+          Read the Full Journey
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-brand-black border-t border-brand-cream/10 py-20 px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-20">
+        <!-- Logo / Intro -->
+        <div class="lg:col-span-5">
+          <h3 class="font-serif text-3xl tracking-[0.3em] text-brand-cream mb-6">MAISON RAGHAV</h3>
+          <p class="text-sm text-brand-cream/40 max-w-sm leading-relaxed font-light mb-8">
+            Elevating the art of intimates through meticulous craftsmanship, unapologetic inclusivity, and the pursuit
+            of absolute elegance.
+          </p>
+          <form class="flex items-center border-b border-brand-cream/20 pb-2 max-w-xs">
+            <input type="email" placeholder="Subscribe for exclusivity"
+              class="bg-transparent border-none outline-none text-xs text-brand-cream w-full placeholder:text-brand-cream/30">
+            <button type="button"
+              class="text-[9px] tracking-widest uppercase text-brand-gold hover:text-brand-cream transition-colors">Join</button>
+          </form>
+        </div>
+
+        <!-- Links -->
+        <div class="lg:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-8">
+          <div>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-brand-gold mb-6">Boutique</p>
+            <ul class="space-y-4">
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Bras &
+                  Bralettes</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Knickers &
+                  Thongs</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Nightwear &
+                  Lounge</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Accessories</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-brand-gold mb-6">Information</p>
+            <ul class="space-y-4">
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Size & Fit
+                  Guide</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Bespoke
+                  Services</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Shipping &
+                  Returns</a></li>
+              <li><a href="#"
+                  class="text-xs font-light text-brand-cream/50 hover:text-brand-gold transition-colors">Contact Client
+                  Care</a></li>
+            </ul>
+          </div>
+          <div class="col-span-2 md:col-span-1 border-t md:border-t-0 border-brand-cream/10 pt-8 md:pt-0">
+            <p class="text-[10px] tracking-[0.3em] uppercase text-brand-gold mb-6">Atelier</p>
+            <p class="text-xs font-light text-brand-cream/50 mb-4 leading-relaxed">
+              14 Rue de la Paix<br>75002 Paris, France
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-brand-cream/50 hover:text-brand-gold transition-colors">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.88z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col md:flex-row justify-between items-center text-[9px] tracking-widest uppercase text-brand-cream/30">
+        <p>© 2026 Maison Raghav. All rights reserved.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-brand-gold transition-colors">Privacy</a>
+          <a href="#" class="hover:text-brand-gold transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
